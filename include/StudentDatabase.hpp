@@ -2,8 +2,8 @@
 
 #include "Student.hpp"
 #include "HashTable.hpp"
-#include "AVLTree.hpp"
-#include "DynamicArray.hpp"
+#include "AVLTree/AVLTree.hpp"
+#include "LAB2_sem2/DynamicArray.hpp"
 
 class StudentDatabase {
 private:

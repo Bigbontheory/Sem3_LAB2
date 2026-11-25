@@ -1,7 +1,7 @@
 #pragma once
 
-#include "IDictionary.hpp"
-#include "DynamicArray.hpp"
+#include "Interface/IDictionary.hpp"
+#include "LAB2_sem2/DynamicArray.hpp"
 #include "HashSlot.hpp"
 #include "PolynomialHasher.hpp"
 #include "Hash.hpp"

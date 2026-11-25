@@ -1,7 +1,7 @@
 #include <gtest/gtest.h>
 #include <string>
-#include "DynamicArray.hpp"
-#include "AVLTree.hpp"
+#include "LAB2_sem2/DynamicArray.hpp"
+#include "AVLTree/AVLTree.hpp"
 
 TEST(AVLTreeTest, EmptyTreeState) {
     AVLTree<int, std::string> tree;

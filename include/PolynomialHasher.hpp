@@ -2,7 +2,7 @@
 
 #include<cstdint>
 #include<random>
-#include"DynamicArray.hpp"
+#include"LAB2_sem2/DynamicArray.hpp"
 
 class PolynomialHasher {
 private:
