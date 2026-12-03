@@ -13,7 +13,7 @@ set(HEADERS
 )
 
 
-add_executable(LAB2 main.cpp ${HEADERS}
+add_executable(LAB2 ui/main.cpp ui/Benchmark.cpp ${HEADERS}
         include/Student.hpp
         include/StudentPrint.hpp
         include/StudentDatabase.hpp
