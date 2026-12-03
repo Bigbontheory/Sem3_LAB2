@@ -2,7 +2,7 @@
 #include <string>
 #include <set>
 #include <stdexcept>
-#include "HashTable.hpp"
+#include "hash/HashTable.hpp"
 
 
 TEST(HashTableDetailedTest, EmptyTableState) {

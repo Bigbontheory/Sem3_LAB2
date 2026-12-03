@@ -1,5 +1,5 @@
 #include "Benchmark.hpp"
-#include "StudentDatabase.hpp"
+#include "database/StudentDatabase.hpp"
 
 #include <algorithm>
 #include <array>

@@ -1,5 +1,5 @@
 #include <gtest/gtest.h>
-#include "StudentDatabase.hpp"
+#include "database/StudentDatabase.hpp"
 
 
 static Student make_student(int id, int year, const std::string& name = "Test") {

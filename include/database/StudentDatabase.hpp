@@ -1,7 +1,7 @@
 #pragma once
 
 #include "Student.hpp"
-#include "HashTable.hpp"
+#include "hash/HashTable.hpp"
 #include "AVLTree/AVLTree.hpp"
 #include "LAB2_sem2/DynamicArray.hpp"
 

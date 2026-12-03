@@ -6,19 +6,19 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 
 set(HEADERS
-        include/HashSlot.hpp
-        include/PolynomialHasher.hpp
-        include/HashTable.hpp
-        include/Hash.hpp
+        include/hash/HashSlot.hpp
+        include/hash/PolynomialHasher.hpp
+        include/hash/HashTable.hpp
+        include/hash/Hash.hpp
 )
 
 
 add_executable(LAB2 ui/main.cpp ui/Benchmark.cpp ${HEADERS}
-        include/Student.hpp
-        include/StudentPrint.hpp
-        include/StudentDatabase.hpp
-        include/StudentDatabase.cpp)
-target_include_directories(LAB2 PRIVATE include "${CMAKE_CURRENT_SOURCE_DIR}/..")
+        include/database/Student.hpp
+        include/database/StudentPrint.hpp
+        include/database/StudentDatabase.hpp
+        include/database/StudentDatabase.cpp)
+target_include_directories(LAB2 PRIVATE include)
 
 include(FetchContent)
 FetchContent_Declare(glfw GIT_REPOSITORY https://github.com/glfw/glfw.git GIT_TAG 3.4)
@@ -57,11 +57,11 @@ add_executable(AllTests
         tests/AVLTreeTests.cpp
         tests/DatabaseTests.cpp
         ${HEADERS}
-        include/StudentDatabase.cpp
+        include/database/StudentDatabase.cpp
 )
 
 
-target_include_directories(AllTests PRIVATE include "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_include_directories(AllTests PRIVATE include)
 
 
 target_link_libraries(AllTests PRIVATE GTest::gtest GTest::gtest_main)
